@@ -1,0 +1,24 @@
+{
+  "name": "ui-exercise",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "start:backend": "npm run dev --workspace=backend",
+    "start:frontend": "npm run dev --workspace=frontend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/philwaters-until/ui-exercise.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/philwaters-until/ui-exercise/issues"
+  },
+  "homepage": "https://github.com/philwaters-until/ui-exercise#readme"
+}
